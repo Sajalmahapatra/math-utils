@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test coverage
+coverage/
+.nyc_output/
+.nyc
+
+
+# VSCode settings
+.vscode/
+
+#package-lock.json
+package-lock.json
